@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Modern Tech Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">Lumina.</div>
+           
+            <div class="cart-icon">
+                🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul id="category-list">
+                <li><button class="filter-btn active" data-category="All">All Products</button></li>
+                <li><button class="filter-btn" data-category="Audio">Audio</button></li>
+                <li><button class="filter-btn" data-category="Wearables">Wearables</button></li>
+                <li><button class="filter-btn" data-category="Accessories">Accessories</button></li>
+            </ul>
+        </aside>
+
+        <section class="product-section">
+            <div class="section-header">
+                <h2 id="current-category">All Products</h2>
+                <span id="product-count" class="text-muted">Loading...</span>
+            </div>
+            <div id="product-grid" class="grid">
+                </div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast">Item added to cart!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
